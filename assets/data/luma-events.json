@@ -2,34 +2,6 @@
   "source": "https://luma.com/ralfsgameclub?k=c",
   "events": [
     {
-      "id": "evt-zaJ4ZzX3J21t3JO",
-      "name": "Weekly Sunday World Language Table @Ralf’s",
-      "url": "https://luma.com/6un01li9",
-      "start_at": "2026-11-29T19:00:00.000Z",
-      "end_at": "2026-11-29T21:30:00.000Z",
-      "timezone": "America/Puerto_Rico",
-      "cover_url": "https://images.lumacdn.com/uploads/4z/650d7108-b8c8-416c-8c4e-a94ae718309f.png",
-      "presenter": "Ralf's Game Club",
-      "location": "407 C. del Parque, San Juan",
-      "guest_count": 2,
-      "featured_guests": [
-        {
-          "name": "Karlo Meléndez",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_25.png"
-        },
-        {
-          "name": "Tanairi Taylor",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_27.png"
-        }
-      ],
-      "luma_visibility": "public",
-      "luma_tags": [],
-      "access_type": "open",
-      "access_label": "Open-space event",
-      "access_note": "Open to the public · Walk-ins welcome while space is available.",
-      "access_cta": "View event on Luma →"
-    },
-    {
       "id": "evt-6USnFcgi6jzpTSY",
       "name": "BitDevs San Juan Monthly Meetup @Ralf's",
       "url": "https://luma.com/rl5kplkq",
