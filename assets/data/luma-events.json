@@ -11,11 +11,15 @@
       "cover_url": "https://images.lumacdn.com/uploads/mu/660d9cbe-347f-40eb-8fc5-19a97a5a40a2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 5,
+      "guest_count": 6,
       "featured_guests": [
         {
           "name": "Anna",
           "avatar_url": "https://images.lumacdn.com/uploads/v9/c914c3dd-e41e-4e82-9647-c30c4f92ca37.jpg"
+        },
+        {
+          "name": "David I",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_34.png"
         },
         {
           "name": "Shawn Douglass",
