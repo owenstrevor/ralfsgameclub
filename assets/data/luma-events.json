@@ -39,8 +39,24 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 2,
+      "guest_count": 6,
       "featured_guests": [
+        {
+          "name": "Robert Hirsch",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_13.png"
+        },
+        {
+          "name": "Robert Hirsch Ph.D.",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_42.png"
+        },
+        {
+          "name": "Eugenio Gil de la Madrid",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_11.png"
+        },
+        {
+          "name": "SethDub",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
+        },
         {
           "name": "Chris Piatt",
           "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_21.png"
