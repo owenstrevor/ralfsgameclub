@@ -2,6 +2,81 @@
   "source": "https://luma.com/ralfsgameclub?k=c",
   "events": [
     {
+      "id": "evt-zaJ4ZzX3J21t3JO",
+      "name": "Weekly Sunday World Language Table @Ralf’s",
+      "url": "https://luma.com/6un01li9",
+      "start_at": "2026-12-06T19:00:00.000Z",
+      "end_at": "2026-12-06T21:30:00.000Z",
+      "timezone": "America/Puerto_Rico",
+      "cover_url": "https://images.lumacdn.com/uploads/4z/650d7108-b8c8-416c-8c4e-a94ae718309f.png",
+      "presenter": "Ralf's Game Club",
+      "location": "407 C. del Parque, San Juan",
+      "guest_count": 2,
+      "featured_guests": [
+        {
+          "name": "Karlo Meléndez",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_25.png"
+        },
+        {
+          "name": "Tanairi Taylor",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_27.png"
+        }
+      ],
+      "luma_visibility": "public",
+      "luma_tags": [],
+      "access_type": "open",
+      "access_label": "Open-space event",
+      "access_note": "Open to the public · Walk-ins welcome while space is available.",
+      "access_cta": "View event on Luma →"
+    },
+    {
+      "id": "evt-3i5wESogfSFpgRb",
+      "name": "AI Tuesdays San Juan 1",
+      "url": "https://luma.com/wfs0stx9",
+      "start_at": "2026-12-08T22:00:00.000Z",
+      "end_at": "2026-12-09T00:00:00.000Z",
+      "timezone": "America/Puerto_Rico",
+      "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
+      "presenter": "Ralf's Game Club",
+      "location": "407 C. del Parque, San Juan",
+      "guest_count": 2,
+      "featured_guests": [
+        {
+          "name": "Chris Piatt",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_21.png"
+        },
+        {
+          "name": "Darryl",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_41.png"
+        }
+      ],
+      "luma_visibility": "public",
+      "luma_tags": [],
+      "access_type": "private",
+      "access_label": "Private event",
+      "access_note": "Registration required · Only registered guests may enter.",
+      "access_cta": "Register on Luma →"
+    },
+    {
+      "id": "evt-TE7kiCWO8vAtWna",
+      "name": "Ralf’s Senior Social Hours | December 2026",
+      "url": "https://luma.com/r2d33rqe",
+      "start_at": "2026-12-10T17:30:00.000Z",
+      "end_at": "2026-12-17T20:30:00.000Z",
+      "timezone": "America/Puerto_Rico",
+      "cover_url": "https://images.lumacdn.com/uploads/fg/6ee9df92-ff59-40bf-bfb2-d1efadc02e15.png",
+      "presenter": "Ralf's Game Club",
+      "location": "407 C. del Parque, San Juan",
+      "guest_count": 0,
+      "featured_guests": [],
+      "luma_visibility": "public",
+      "luma_tags": [],
+      "access_type": "private",
+      "access_label": "Private event",
+      "access_note": "Registration required · Only registered guests may enter.",
+      "access_cta": "Register on Luma →"
+    },
+    {
       "id": "evt-DYXYzsUvDGHwIuY",
       "name": "Weekly Thursday Board Game Meet Up @Ralf’s",
       "url": "https://luma.com/e169ys8s",
@@ -38,6 +113,49 @@
       "access_label": "Open-space event",
       "access_note": "Open to the public · Walk-ins welcome while space is available.",
       "access_cta": "View event on Luma →"
+    },
+    {
+      "id": "evt-ReIsZ7dVAGDcFVG",
+      "name": "🎄 Christmas Eve Board Game Night @Ralf’s",
+      "url": "https://luma.com/gbbdaebb",
+      "start_at": "2026-12-24T22:00:00.000Z",
+      "end_at": "2026-12-25T01:30:00.000Z",
+      "timezone": "America/Puerto_Rico",
+      "cover_url": "https://images.lumacdn.com/uploads/o4/8cc024f2-02ca-4d3b-a2fa-49b51d736ef0.png",
+      "presenter": "Ralf's Game Club",
+      "location": "407 C. del Parque, San Juan",
+      "guest_count": 1,
+      "featured_guests": [
+        {
+          "name": "Fernando Alers",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_26.png"
+        }
+      ],
+      "luma_visibility": "public",
+      "luma_tags": [],
+      "access_type": "private",
+      "access_label": "Private event",
+      "access_note": "Registration required · Only registered guests may enter.",
+      "access_cta": "Register on Luma →"
+    },
+    {
+      "id": "evt-TGKGeOaaWEOv6IV",
+      "name": "Conscious Parenting Book Talk @Ralf’s",
+      "url": "https://luma.com/xx20tqdp",
+      "start_at": "2027-01-25T22:30:00.000Z",
+      "end_at": "2027-01-26T01:30:00.000Z",
+      "timezone": "America/Puerto_Rico",
+      "cover_url": "https://images.lumacdn.com/uploads/7j/e3e8d3f6-0c66-403d-bcd4-962373670bc9.png",
+      "presenter": "Ralf's Game Club",
+      "location": "407 C. del Parque, San Juan",
+      "guest_count": 0,
+      "featured_guests": [],
+      "luma_visibility": "public",
+      "luma_tags": [],
+      "access_type": "private",
+      "access_label": "Private event",
+      "access_note": "Registration required · Only registered guests may enter.",
+      "access_cta": "Register on Luma →"
     }
   ]
 }
