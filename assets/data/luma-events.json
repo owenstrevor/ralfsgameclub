@@ -39,8 +39,16 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 6,
+      "guest_count": 8,
       "featured_guests": [
+        {
+          "name": "Zaahira ✨️",
+          "avatar_url": "https://images.lumacdn.com/avatars/l1/5fe35dc4-3dbb-4bbc-8271-ce061dbe6ef6.jpg"
+        },
+        {
+          "name": "Kahlil Mendez",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_27.png"
+        },
         {
           "name": "Robert Hirsch",
           "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_13.png"
