@@ -11,8 +11,12 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 11,
+      "guest_count": 12,
       "featured_guests": [
+        {
+          "name": "Nefthali Medina",
+          "avatar_url": "https://images.lumacdn.com/uploads/px/a49edc5c-95ba-43b9-852a-bd7dfd577b89.jpg"
+        },
         {
           "name": "Anna",
           "avatar_url": "https://images.lumacdn.com/uploads/v9/c914c3dd-e41e-4e82-9647-c30c4f92ca37.jpg"
@@ -48,10 +52,6 @@
         {
           "name": "SethDub",
           "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
-        },
-        {
-          "name": "Chris Piatt",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_21.png"
         }
       ],
       "luma_visibility": "public",
