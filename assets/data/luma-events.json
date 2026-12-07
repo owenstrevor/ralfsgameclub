@@ -11,7 +11,7 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 12,
+      "guest_count": 13,
       "featured_guests": [
         {
           "name": "Nefthali Medina",
@@ -24,6 +24,10 @@
         {
           "name": "Zaahira ✨️",
           "avatar_url": "https://images.lumacdn.com/avatars/l1/5fe35dc4-3dbb-4bbc-8271-ce061dbe6ef6.jpg"
+        },
+        {
+          "name": "Anton Maghami",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_34.png"
         },
         {
           "name": "Luis Diaz Henriquez",
@@ -48,10 +52,6 @@
         {
           "name": "Eugenio Gil de la Madrid",
           "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_11.png"
-        },
-        {
-          "name": "SethDub",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
         }
       ],
       "luma_visibility": "public",
