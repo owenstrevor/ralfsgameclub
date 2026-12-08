@@ -11,7 +11,7 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 18,
+      "guest_count": 19,
       "featured_guests": [
         {
           "name": "Brad",
@@ -28,6 +28,10 @@
         {
           "name": "Zaahira ✨️",
           "avatar_url": "https://images.lumacdn.com/avatars/l1/5fe35dc4-3dbb-4bbc-8271-ce061dbe6ef6.jpg"
+        },
+        {
+          "name": "Meir Bank",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
         },
         {
           "name": "Al",
@@ -48,10 +52,6 @@
         {
           "name": "Anton Maghami",
           "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_34.png"
-        },
-        {
-          "name": "Luis Diaz Henriquez",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_38.png"
         }
       ],
       "luma_visibility": "public",
