@@ -2,66 +2,6 @@
   "source": "https://luma.com/ralfsgameclub?k=c",
   "events": [
     {
-      "id": "evt-3i5wESogfSFpgRb",
-      "name": "AI Tuesdays San Juan 1",
-      "url": "https://luma.com/wfs0stx9",
-      "start_at": "2026-12-08T22:00:00.000Z",
-      "end_at": "2026-12-09T00:00:00.000Z",
-      "timezone": "America/Puerto_Rico",
-      "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
-      "presenter": "Ralf's Game Club",
-      "location": "407 C. del Parque, San Juan",
-      "guest_count": 19,
-      "featured_guests": [
-        {
-          "name": "Brad",
-          "avatar_url": "https://images.lumacdn.com/avatars/gu/230913a2-781b-4743-9c9a-9fccd178824c.jpg"
-        },
-        {
-          "name": "Nefthali Medina",
-          "avatar_url": "https://images.lumacdn.com/uploads/px/a49edc5c-95ba-43b9-852a-bd7dfd577b89.jpg"
-        },
-        {
-          "name": "Anna",
-          "avatar_url": "https://images.lumacdn.com/uploads/v9/c914c3dd-e41e-4e82-9647-c30c4f92ca37.jpg"
-        },
-        {
-          "name": "Zaahira ✨️",
-          "avatar_url": "https://images.lumacdn.com/avatars/l1/5fe35dc4-3dbb-4bbc-8271-ce061dbe6ef6.jpg"
-        },
-        {
-          "name": "Meir Bank",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
-        },
-        {
-          "name": "Al",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_6.png"
-        },
-        {
-          "name": "Ned Mahic",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
-        },
-        {
-          "name": "B C",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_39.png"
-        },
-        {
-          "name": "Tongtong",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_47.png"
-        },
-        {
-          "name": "Anton Maghami",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_34.png"
-        }
-      ],
-      "luma_visibility": "public",
-      "luma_tags": [],
-      "access_type": "private",
-      "access_label": "Private event",
-      "access_note": "Registration required · Only registered guests may enter.",
-      "access_cta": "Register on Luma →"
-    },
-    {
       "id": "evt-TE7kiCWO8vAtWna",
       "name": "Ralf’s Senior Social Hours | December 2026",
       "url": "https://luma.com/r2d33rqe",
