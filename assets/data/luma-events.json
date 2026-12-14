@@ -11,11 +11,23 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 5,
+      "guest_count": 8,
       "featured_guests": [
+        {
+          "name": "Adam Masonbrink",
+          "avatar_url": "https://images.lumacdn.com/uploads/jj/f27455bb-505a-4037-9362-d36d9abe8e10.jpg"
+        },
         {
           "name": "Brad",
           "avatar_url": "https://images.lumacdn.com/avatars/gu/230913a2-781b-4743-9c9a-9fccd178824c.jpg"
+        },
+        {
+          "name": "Kris",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_25.png"
+        },
+        {
+          "name": "Carmen",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_23.png"
         },
         {
           "name": "Robert Hirsch",
