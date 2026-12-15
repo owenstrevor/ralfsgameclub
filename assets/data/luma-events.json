@@ -11,8 +11,12 @@
       "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 8,
+      "guest_count": 17,
       "featured_guests": [
+        {
+          "name": "Camille Hood",
+          "avatar_url": "https://images.lumacdn.com/uploads/uq/ab55fd9d-0f3f-4c56-81e6-ce23f8d3df0a.jpg"
+        },
         {
           "name": "Adam Masonbrink",
           "avatar_url": "https://images.lumacdn.com/uploads/jj/f27455bb-505a-4037-9362-d36d9abe8e10.jpg"
@@ -22,28 +26,32 @@
           "avatar_url": "https://images.lumacdn.com/avatars/gu/230913a2-781b-4743-9c9a-9fccd178824c.jpg"
         },
         {
-          "name": "Kris",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_25.png"
+          "name": "Angel Agramonte Nieves",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_43.png"
         },
         {
-          "name": "Carmen",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_23.png"
+          "name": "Eduardo Padial",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_33.png"
         },
         {
-          "name": "Robert Hirsch",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_13.png"
+          "name": "Chris Toph",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
         },
         {
-          "name": "Shawn Douglass",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_18.png"
+          "name": "Chen",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_8.png"
         },
         {
-          "name": "Chris Piatt",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_21.png"
+          "name": "SethDub",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
         },
         {
-          "name": "Mayte Kairuz",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_10.png"
+          "name": "William Li",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
+        },
+        {
+          "name": "Ramon Olivencia",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
         }
       ],
       "luma_visibility": "public",
