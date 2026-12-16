@@ -2,66 +2,6 @@
   "source": "https://luma.com/ralfsgameclub?k=c",
   "events": [
     {
-      "id": "evt-WBs0qiGkGTxBoVp",
-      "name": "AI Tuesdays San Juan 2",
-      "url": "https://luma.com/bfx9t486",
-      "start_at": "2026-12-15T22:00:00.000Z",
-      "end_at": "2026-12-16T00:00:00.000Z",
-      "timezone": "America/Puerto_Rico",
-      "cover_url": "https://images.lumacdn.com/uploads/v0/1401a24e-25ec-47d0-bd03-d370f13cf0c2.png",
-      "presenter": "Ralf's Game Club",
-      "location": "407 C. del Parque, San Juan",
-      "guest_count": 17,
-      "featured_guests": [
-        {
-          "name": "Camille Hood",
-          "avatar_url": "https://images.lumacdn.com/uploads/uq/ab55fd9d-0f3f-4c56-81e6-ce23f8d3df0a.jpg"
-        },
-        {
-          "name": "Adam Masonbrink",
-          "avatar_url": "https://images.lumacdn.com/uploads/jj/f27455bb-505a-4037-9362-d36d9abe8e10.jpg"
-        },
-        {
-          "name": "Brad",
-          "avatar_url": "https://images.lumacdn.com/avatars/gu/230913a2-781b-4743-9c9a-9fccd178824c.jpg"
-        },
-        {
-          "name": "Angel Agramonte Nieves",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_43.png"
-        },
-        {
-          "name": "Eduardo Padial",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_33.png"
-        },
-        {
-          "name": "Chris Toph",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
-        },
-        {
-          "name": "Chen",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_8.png"
-        },
-        {
-          "name": "SethDub",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
-        },
-        {
-          "name": "William Li",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
-        },
-        {
-          "name": "Ramon Olivencia",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_20.png"
-        }
-      ],
-      "luma_visibility": "public",
-      "luma_tags": [],
-      "access_type": "private",
-      "access_label": "Private event",
-      "access_note": "Registration required · Only registered guests may enter.",
-      "access_cta": "Register on Luma →"
-    },
-    {
       "id": "evt-nSApbN0xBBCh0T7",
       "name": "Weekly Thursday Board Game Meet Up @Ralf’s",
       "url": "https://luma.com/gfc4sd83",
