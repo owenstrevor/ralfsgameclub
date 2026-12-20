@@ -2,25 +2,6 @@
   "source": "https://luma.com/ralfsgameclub?k=c",
   "events": [
     {
-      "id": "evt-GuBpC6MeEcDGzvv",
-      "name": "Weekly Sunday World Language Table @Ralf’s",
-      "url": "https://luma.com/mqb3z7dw",
-      "start_at": "2026-12-20T19:00:00.000Z",
-      "end_at": "2026-12-20T21:30:00.000Z",
-      "timezone": "America/Puerto_Rico",
-      "cover_url": "https://images.lumacdn.com/uploads/lp/29eeeab6-cd56-4e68-a244-26c2ea85b9de.png",
-      "presenter": "Ralf's Game Club",
-      "location": "407 C. del Parque, San Juan",
-      "guest_count": 0,
-      "featured_guests": [],
-      "luma_visibility": "public",
-      "luma_tags": [],
-      "access_type": "open",
-      "access_label": "Open-space event",
-      "access_note": "Open to the public · Walk-ins welcome while space is available.",
-      "access_cta": "View event on Luma →"
-    },
-    {
       "id": "evt-vzE10HzZhcm13Bk",
       "name": "AI Builder Tuesdays San Juan 3",
       "url": "https://luma.com/9hqwwnuz",
@@ -30,11 +11,23 @@
       "cover_url": "https://images.lumacdn.com/uploads/wy/b2354e2b-51df-4066-8bc7-dc5d747e959f.jpg",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 4,
+      "guest_count": 7,
       "featured_guests": [
         {
           "name": "Nuzair Nuwais",
           "avatar_url": "https://cdn.lu.ma/avatars/iz/2cf97e47-a320-4900-bc69-d848d6181256"
+        },
+        {
+          "name": "Barry Wilson",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_10.png"
+        },
+        {
+          "name": "Jan Carlos Byl",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_26.png"
+        },
+        {
+          "name": "Geraldo E. Jusino",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_38.png"
         },
         {
           "name": "Justin",
@@ -150,6 +143,25 @@
       "end_at": "2026-12-31T02:00:00.000Z",
       "timezone": "America/Puerto_Rico",
       "cover_url": "https://images.lumacdn.com/uploads/cu/7d814da8-9cd9-466f-a57c-f7b0000e9c10.jpg",
+      "presenter": "Ralf's Game Club",
+      "location": "407 C. del Parque, San Juan",
+      "guest_count": 0,
+      "featured_guests": [],
+      "luma_visibility": "public",
+      "luma_tags": [],
+      "access_type": "private",
+      "access_label": "Private event",
+      "access_note": "Registration required · Only registered guests may enter.",
+      "access_cta": "Register on Luma →"
+    },
+    {
+      "id": "evt-zhmXJIsdzwg63Sm",
+      "name": "New Year’s Eve 2027 | Play into the New Year @Ralf’s",
+      "url": "https://luma.com/6jkmz2wg",
+      "start_at": "2026-12-31T23:00:00.000Z",
+      "end_at": "2027-01-01T04:30:00.000Z",
+      "timezone": "America/Puerto_Rico",
+      "cover_url": "https://images.lumacdn.com/uploads/pc/a56a2600-ceea-4314-afe3-416159d386bd.png",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
       "guest_count": 0,
