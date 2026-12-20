@@ -30,11 +30,23 @@
       "cover_url": "https://images.lumacdn.com/uploads/wy/b2354e2b-51df-4066-8bc7-dc5d747e959f.jpg",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 1,
+      "guest_count": 4,
       "featured_guests": [
         {
           "name": "Nuzair Nuwais",
           "avatar_url": "https://cdn.lu.ma/avatars/iz/2cf97e47-a320-4900-bc69-d848d6181256"
+        },
+        {
+          "name": "Justin",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_4.png"
+        },
+        {
+          "name": "Rene Simon Cruz",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_40.png"
+        },
+        {
+          "name": "Edgardo Hernandez",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_9.png"
         }
       ],
       "luma_visibility": "public",
