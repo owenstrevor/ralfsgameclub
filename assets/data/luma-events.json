@@ -11,11 +11,15 @@
       "cover_url": "https://images.lumacdn.com/uploads/wy/b2354e2b-51df-4066-8bc7-dc5d747e959f.jpg",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 7,
+      "guest_count": 8,
       "featured_guests": [
         {
           "name": "Nuzair Nuwais",
           "avatar_url": "https://cdn.lu.ma/avatars/iz/2cf97e47-a320-4900-bc69-d848d6181256"
+        },
+        {
+          "name": "SethDub",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
         },
         {
           "name": "Barry Wilson",
@@ -121,11 +125,15 @@
       "cover_url": "https://images.lumacdn.com/uploads/dv/30c15fbb-8494-4d84-b67e-37efef6a7328.jpg",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 1,
+      "guest_count": 2,
       "featured_guests": [
         {
           "name": "Nuzair Nuwais",
           "avatar_url": "https://cdn.lu.ma/avatars/iz/2cf97e47-a320-4900-bc69-d848d6181256"
+        },
+        {
+          "name": "Karim Hassan",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_7.png"
         }
       ],
       "luma_visibility": "public",
