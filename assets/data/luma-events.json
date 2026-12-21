@@ -11,43 +11,47 @@
       "cover_url": "https://images.lumacdn.com/uploads/wy/b2354e2b-51df-4066-8bc7-dc5d747e959f.jpg",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 9,
+      "guest_count": 20,
       "featured_guests": [
+        {
+          "name": "Brad",
+          "avatar_url": "https://images.lumacdn.com/avatars/gu/230913a2-781b-4743-9c9a-9fccd178824c.jpg"
+        },
+        {
+          "name": "Joyce Chow",
+          "avatar_url": "https://images.lumacdn.com/avatars/qo/0fce320d-72d3-4970-af20-e855785ae87c"
+        },
+        {
+          "name": "Michael Terpin",
+          "avatar_url": "https://images.lumacdn.com/avatars/hp/5902f63c-fd18-4346-96ce-254cd51f7f1d.jpg"
+        },
+        {
+          "name": "Camille Hood",
+          "avatar_url": "https://images.lumacdn.com/uploads/uq/ab55fd9d-0f3f-4c56-81e6-ce23f8d3df0a.jpg"
+        },
         {
           "name": "Nuzair Nuwais",
           "avatar_url": "https://cdn.lu.ma/avatars/iz/2cf97e47-a320-4900-bc69-d848d6181256"
         },
         {
-          "name": "Caleb navarro",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_22.png"
+          "name": "Alex B",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_44.png"
         },
         {
-          "name": "SethDub",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_3.png"
+          "name": "Pedro",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_23.png"
         },
         {
-          "name": "Barry Wilson",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_10.png"
+          "name": "Rose Zhao",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_27.png"
         },
         {
-          "name": "Jan Carlos Byl",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_26.png"
+          "name": "Carmen",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_23.png"
         },
         {
-          "name": "Geraldo E. Jusino",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_38.png"
-        },
-        {
-          "name": "Justin",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_4.png"
-        },
-        {
-          "name": "Rene Simon Cruz",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_40.png"
-        },
-        {
-          "name": "Edgardo Hernandez",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_9.png"
+          "name": "Shawn Douglass",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_18.png"
         }
       ],
       "luma_visibility": "public",
