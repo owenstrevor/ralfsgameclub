@@ -11,8 +11,12 @@
       "cover_url": "https://images.lumacdn.com/uploads/wy/b2354e2b-51df-4066-8bc7-dc5d747e959f.jpg",
       "presenter": "Ralf's Game Club",
       "location": "407 C. del Parque, San Juan",
-      "guest_count": 20,
+      "guest_count": 24,
       "featured_guests": [
+        {
+          "name": "Mike M",
+          "avatar_url": "https://images.lumacdn.com/avatars/9p/cc56a13a-8c4c-4e32-a3e5-c17bd116ec45.jpg"
+        },
         {
           "name": "Brad",
           "avatar_url": "https://images.lumacdn.com/avatars/gu/230913a2-781b-4743-9c9a-9fccd178824c.jpg"
@@ -34,24 +38,20 @@
           "avatar_url": "https://cdn.lu.ma/avatars/iz/2cf97e47-a320-4900-bc69-d848d6181256"
         },
         {
+          "name": "Elijah Chancey",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_41.png"
+        },
+        {
+          "name": "Jess",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_24.png"
+        },
+        {
+          "name": "James Khalif",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_17.png"
+        },
+        {
           "name": "Alex B",
           "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_44.png"
-        },
-        {
-          "name": "Pedro",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_23.png"
-        },
-        {
-          "name": "Rose Zhao",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_27.png"
-        },
-        {
-          "name": "Carmen",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_23.png"
-        },
-        {
-          "name": "Shawn Douglass",
-          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_18.png"
         }
       ],
       "luma_visibility": "public",
