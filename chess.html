@@ -200,12 +200,17 @@
 
     /* ── Footer ── */
     footer {
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem 2rem;
       border-top: 1px solid var(--border);
       padding-top: 1.6rem;
       display: flex;
       justify-content: center;
     }
 
+    .terms-link { color: var(--muted); font-size: .9rem; text-underline-offset: .2em; }
+    .terms-link:hover, .terms-link:focus-visible { color: var(--orange); }
     .maps-link {
       display: inline-flex;
       align-items: center;
@@ -289,6 +294,7 @@
           </svg>
           407 Calle Del Parque, Ciudadela de Santurce
         </a>
+        <a class="terms-link" href="communications.html" data-en="Communications Terms" data-es="Términos de comunicación">Communications Terms</a>
       </footer>
 
     </div>
