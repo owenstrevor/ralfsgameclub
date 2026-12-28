@@ -54,7 +54,7 @@
   </header>
   <main id="top">
     <section class="hero"><div class="hero-copy"><div class="eyebrow">Bring your own event to Ralf's</div><h1>Not another <span class="accent">boring party</span></h1><div class="hero-bottom"><p class="hero-description">Games, big-screen moments, and room for your people. <strong>You bring the occasion—we'll help make it memorable.</strong></p><div class="hero-actions"><a class="cta" href="#availability" onclick="openAvailability(event)"><span class="cta-plus">+</span>Get reservation now<span class="cta-arrow">→</span></a></div></div></div><div class="service-strip" aria-label="Explore Ralf's"><a href="host.html"><span>🤝</span>Host With Us</a><a href="community.html"><span>♟️</span>Weekly Meetups</a><a href="visit.html"><span>📍</span>Opening Hours &amp; Address</a></div></section>
-    <section class="why-ralfs" id="why-ralfs"><div class="section-label">More than a room full of games.</div><h2>Why Ralf's?</h2><div class="value-list"><article class="value-item"><span class="value-number">01</span><div class="value-copy"><h3>Built-in energy</h3><p>Games and shared activities help everyone join in, so the host does not have to carry the whole room.</p></div></article><article class="value-item"><span class="value-number">02</span><div class="value-copy"><h3>Creative freedom</h3><p>Bring your theme, your people, and your own way of celebrating. We help make the space work around your idea.</p></div></article><article class="value-item"><span class="value-number">03</span><div class="value-copy"><h3>More than a table</h3><p>Big-screen play, board games, photos, and event support turn an ordinary gathering into a shared memory.</p></div></article></div></section>
+    <section class="why-ralfs" id="why-ralfs"><div class="section-label">More than a room full of games.</div><h2>Why Ralf's?</h2><div style="margin:30px 0"><img src="/assets/club/hall.webp" loading="lazy" alt="The main game room with rows of orange booths and shelves of board games" style="display:block;width:100%;height:auto;aspect-ratio:2.45;object-fit:cover;object-position:50% 45%;border-radius:14px"></div><div class="value-list"><article class="value-item"><span class="value-number">01</span><div class="value-copy"><h3>Built-in energy</h3><p>Games and shared activities help everyone join in, so the host does not have to carry the whole room.</p></div></article><article class="value-item"><span class="value-number">02</span><div class="value-copy"><h3>Creative freedom</h3><p>Bring your theme, your people, and your own way of celebrating. We help make the space work around your idea.</p></div></article><article class="value-item"><span class="value-number">03</span><div class="value-copy"><h3>More than a table</h3><p>Big-screen play, board games, photos, and event support turn an ordinary gathering into a shared memory.</p></div></article></div></section>
     <section id="reserve-options"><div><div class="section-label">One more way to celebrate</div><h2>What if Ralf's designed and ran the whole party?</h2><p>This is a one-to-one custom event service for your group. Tell us your people, occasion, and idea—Ralf's will help design the experience, organize the space, and run the event with you.</p><a class="cta" href="custom-events.html"><span class="cta-plus">+</span>Plan my custom event<span class="cta-arrow">→</span></a></div><div class="reserve-panel" id="spaces"><div class="reserve-option">One-to-one planning <span>Your idea →</span></div><div class="reserve-option">Custom space &amp; activities <span>Designed for you →</span></div><div class="reserve-option">Hosted by Ralf's <span>We run the party →</span></div></div></section>
   </main>
   <dialog class="availability-dialog" id="availability-dialog">
@@ -110,7 +110,7 @@
       const previousBanner = banner.innerHTML;
       const previousTitle = document.title;
       document.title = 'New Year’s Eve 2027 in San Juan | Ralf’s Game Club';
-      banner.innerHTML = '<a class="nye-link" href="' + tickets + '"><span class="announcement-copy">Dec 31 · New Year’s Eve</span><b class="announcement-copy">Get tickets →</b></a>' + banner.querySelector('button').outerHTML;
+      banner.innerHTML = '<a class="nye-link" href="/nye/"><span class="announcement-copy">Dec 31 · New Year’s Eve</span><b class="announcement-copy">Party details →</b></a>' + banner.querySelector('button').outerHTML;
       hero.classList.add('nye');
       hero.innerHTML = `
         <div class="eyebrow">Dec 31 · 7 PM to 12:30 AM · Santurce</div>
@@ -127,7 +127,7 @@
         </div>`;
       Object.assign(translations, {
         'Dec 31 · New Year’s Eve':'31 dic · Despedida de año',
-        'Get tickets →':'Boletos →',
+        'Party details →':'Detalles →',
         'Dec 31 · 7 PM to 12:30 AM · Santurce':'31 dic · 7 PM a 12:30 AM · Santurce',
         'New Year’s Eve':'Despedida',
         'at Ralf’s':'de año',
