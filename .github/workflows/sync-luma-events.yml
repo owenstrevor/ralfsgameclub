@@ -1,8 +1,8 @@
-name: Sync Luma events
+name: Legacy Luma feed sync (manual only)
 
+# The Events page uses the official Luma calendar embed. This legacy sync is
+# retained for manual diagnostics only; it is no longer needed for publication.
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
