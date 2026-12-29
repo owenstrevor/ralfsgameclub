@@ -21,7 +21,7 @@ img{display:block;max-width:100%;object-fit:cover;border-radius:16px}header img{
 h1,h2{font:normal clamp(56px,7.7vw,104px)/.98 Club,Impact,sans-serif;text-transform:uppercase;margin:20px 0;text-wrap:balance}
 h1 em{display:block;color:var(--orange);font-style:normal}h2{font-size:clamp(46px,5vw,74px);margin:0 0 20px}
 .kicker{font:bold 14px/1.5 Arial;letter-spacing:.09em;text-transform:uppercase;color:#ff7734}
-p{max-width:50ch;color:#ddd5cc;margin:12px 0 18px}.buy{display:inline-block;padding:15px 27px;background:var(--orange);color:#100e0b;text-decoration:none;font-weight:bold;border-radius:38px;margin:8px 0}.buy:hover{background:white}
+p{max-width:50ch;color:#ddd5cc;margin:12px 0 18px}.ticket-links{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0}.buy{display:inline-block;padding:15px 20px;background:var(--orange);color:#100e0b;text-decoration:none;font-weight:bold;border-radius:38px}.buy+.buy{background:var(--paper,#fff8ed)}.buy:hover{background:white}
 .pair img{width:100%;aspect-ratio:1.24}.details{display:grid;grid-template-columns:1fr 1fr;gap:14px}.details img{aspect-ratio:3/4}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:14px 0;border-bottom:1px solid #555;text-align:right}th:first-child{text-align:left}thead{font-size:.88rem;color:#ff8a50}
 @media(max-width:780px){.lead,.pair{grid-template-columns:1fr;gap:28px}.lead img{max-width:440px;justify-self:center}h1{font-size:clamp(48px,14vw,88px)}nav{gap:12px;font-size:14px}header img{height:48px}.details{order:2}.buy{width:100%;text-align:center}.kicker{font-size:12px}table{font-size:15px}}
@@ -34,7 +34,10 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,t
 <h1><span data-es="Despedida de año">New Year’s Eve</span> <em><span data-es="en Ralf’s">at Ralf’s</span></em></h1>
 <b>7:00 PM – 12:30 AM AST</b> · <a href="#visit">Santurce</a>
 <p><span data-es="Trae a tu familia y a tus amigos a la última noche de juegos del 2026. Escojan una mesa, disfruten de la pizza y recibamos juntos el 2027.">Bring your friends and family for one last game night in 2026. Pick a booth, grab a slice and count down to 2027 together.</span></p>
-<a class="buy" href="https://luma.com/6jkmz2wg"><span data-es="Comprar boletos">Get tickets</span> ↗</a>
+<div class="ticket-links">
+<a class="buy" href="https://www.eventbrite.com/e/new-years-eve-party-2027-in-san-juan-ralfs-game-club-tickets-2008104179658"><span data-es="Boletos en Eventbrite">Tickets on Eventbrite</span> ↗</a>
+<a class="buy" href="https://luma.com/6jkmz2wg"><span data-es="Boletos en Luma">Tickets on Luma</span> ↗</a>
+</div>
 </div><img src="/assets/club/mascots.webp" fetchpriority="high" alt="Ralf’s mascots celebrating at the bar"></section>
 <section class="pair"><div class="details"><img src="/assets/club/game-night.webp" alt="Friends and family around a board game"><img src="/assets/club/n64.webp" alt="Nintendo 64 beside an orange booth"></div>
 <div><h2><span data-es="Tu entrada incluye">Your ticket includes</span></h2>
@@ -44,7 +47,10 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,t
 <section class="pair" id="tickets"><div><h2><span data-es="Boletos">Tickets</span></h2>
 <table><thead><tr><th><span data-es="Edad">Age</span></th><th>General</th><th><span data-es="Última tanda">Final release</span></th></tr></thead><tbody>
 <tr><th>12+</th><td>$50</td><td>$60</td></tr><tr><th>4–11</th><td>$25</td><td>$30</td></tr><tr><th>0–3</th><td colspan="2"><span data-es="Gratis">Free</span></td></tr></tbody></table>
-<p><span data-es="Los precios de la última tanda aplican al agotarse la entrada general. Consulta la disponibilidad en Luma.">Final release prices apply once general admission sells out. Check Luma for availability.</span></p><a class="buy" href="https://luma.com/6jkmz2wg"><span data-es="Comprar boletos">Get tickets</span> ↗</a></div>
+<p><span data-es="Los precios de la última tanda aplican al agotarse la entrada general. Consulta la disponibilidad en Eventbrite o Luma.">Final release prices apply once general admission sells out. Check Eventbrite or Luma for availability.</span></p><div class="ticket-links">
+<a class="buy" href="https://www.eventbrite.com/e/new-years-eve-party-2027-in-san-juan-ralfs-game-club-tickets-2008104179658"><span data-es="Boletos en Eventbrite">Tickets on Eventbrite</span> ↗</a>
+<a class="buy" href="https://luma.com/6jkmz2wg"><span data-es="Boletos en Luma">Tickets on Luma</span> ↗</a>
+</div></div>
 <img loading="lazy" style="aspect-ratio:1;max-width:400px;justify-self:center" src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,background=white,quality=75,width=400,height=400/uploads/vc/f60e4981-cda0-4460-974f-c657c343f206.png" alt="New Year’s Eve 2027 at Ralf’s Game Club"></section>
 <section id="visit" class="pair"><div><h2><span data-es="Estamos en Santurce">Find us in Santurce</span></h2><b>Ralf’s Game Club</b><p>407 Calle del Parque<br>San Juan, Puerto Rico 00909</p><a href="https://www.google.com/maps/place/Ralf%E2%80%99s+Game+Club/@18.445228,-66.0684355,17z/data=!3m1!4b1!4m6!3m5!1s0x8c036f0068091727:0xea4f56611031c398!8m2!3d18.445228!4d-66.0658606!16s%2Fg%2F11njymghd9"><span data-es="Abrir Google Maps">Open Google Maps</span> ↗</a></div><img loading="lazy" src="/assets/club/gathering.webp" style="object-position:50% 52%" alt="Guests gathered under the Ralf’s Game Club sign"></section>
 </main>
@@ -58,6 +64,7 @@ function language(es){
 }
 function checkEnd(){
  if(Date.now()<Date.parse('2027-01-01T00:30:00-04:00'))return;
+ document.querySelectorAll('.ticket-links .buy + .buy').forEach(a=>a.remove());
  document.querySelectorAll('a.buy').forEach(a=>{a.href='/events.html';a.firstElementChild.dataset.es='Evento pasado · Ver calendario';a.firstElementChild.dataset.en='Event ended · View calendar'});
  language(document.documentElement.lang==='es');
 }
