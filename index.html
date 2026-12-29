@@ -17,6 +17,8 @@
     .nye .eyebrow{letter-spacing:.1em;margin-bottom:18px}
     .nye .hero-bottom{margin-top:26px;flex-wrap:wrap;gap:24px}
     .nye .hero-actions{align-items:center}
+    .nye .hero-actions .cta{width:100%;justify-content:center;font-size:clamp(12px,2.9vw,15px)}
+    .nye .cta+.cta{background:var(--paper);box-shadow:0 5px 0 #777}
     .nye .private-link{text-decoration:underline;text-underline-offset:4px;font-size:.92rem}
     .nye .hero-description strong{display:block;margin-top:.5em}
     @media(max-width:760px){
@@ -121,7 +123,8 @@
             <strong>Ages 12+ from $50 · Ages 4–11 from $25 · Under 4 free</strong>
           </div>
           <div class="hero-actions">
-            <a class="cta" href="${tickets}">Get NYE tickets →</a>
+            <a class="cta" href="https://www.eventbrite.com/e/new-years-eve-party-2027-in-san-juan-ralfs-game-club-tickets-2008104179658">Tickets on Eventbrite →</a>
+            <a class="cta" href="${tickets}">Tickets on Luma →</a>
             <a class="private-link" href="#availability" onclick="openAvailability(event)">Book a private event</a>
           </div>
         </div>`;
@@ -133,7 +136,8 @@
         'at Ralf’s':'de año',
         [hero.querySelector('.hero-description span').textContent]:'Recibe el 2027 con juegos de mesa, videojuegos retro y películas en pantalla grande. Incluye pizza, entremeses y un brindis con champán para adultos a medianoche. Las demás bebidas se venden por separado.',
         'Ages 12+ from $50 · Ages 4–11 from $25 · Under 4 free':'12 años en adelante desde $50 · De 4 a 11 desde $25 · Menores de 4 gratis',
-        'Get NYE tickets →':'Comprar boletos →',
+        'Tickets on Eventbrite →':'Boletos en Eventbrite →',
+        'Tickets on Luma →':'Boletos en Luma →',
         'Book a private event':'Reserva un evento privado'
       });
       function expirePromotion() {
