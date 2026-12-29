@@ -46,6 +46,26 @@
     footer#visit a{color:var(--muted);text-decoration:underline;text-underline-offset:.2em}
     footer#visit a:hover,footer#visit a:focus-visible{color:var(--orange)}
   </style>
+<style>
+    .hero{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:4vw;padding-block:48px 132px}
+    .hero-photo{position:relative;z-index:1;display:block;width:100%;aspect-ratio: .9;max-height:740px;object-fit:cover;object-position:50% 33%;border-radius:18px}
+    .hero h1{font-size:min(6.1vw,7.6rem);line-height:1.05}
+    .hero-bottom{flex-direction:column;align-items:flex-start;gap:22px}
+    .nye .hero-actions{display:flex;flex-flow:row wrap;min-width:0;width:100%;gap:20px 12px}
+    .nye .hero-actions .cta{flex:1 1 auto;width:auto;padding:15px 14px;font-size:clamp(12px,1vw,15px);letter-spacing:.025em}
+    .nye .private-link{flex-basis:100%}
+    .club-gathering{display:block;width:100%;aspect-ratio:1.65;object-fit:cover;object-position:50% 45%;border-radius:14px}
+    @media(max-width:860px){
+      .hero,.hero:has(.nye){grid-template-columns:100%;padding:26px 5vw 118px;gap:0;align-content:center}
+      .hero-copy{display:contents}
+      .hero h1{font-size:min(11.5vw,76px);z-index:2}
+      .hero-photo{grid-area:3/1;aspect-ratio:2;max-height:320px;margin-top:18px;object-position:50% 31%}
+      .hero .hero-bottom{position:relative;z-index:2;display:block;margin-top:18px}
+      .hero .hero-actions{margin-top:18px}
+      .club-gathering{aspect-ratio:1.15}
+    }
+    @media(max-width:500px){.nye .hero-actions .cta{width:100%}}
+  </style>
 </head>
 <body>
   <div class="announcement" id="announcement"><span class="announcement-copy">Now booking</span><strong>birthdays · private events · group play</strong><span class="announcement-copy">in San Juan</span><button aria-label="Close announcement" onclick="document.getElementById('announcement').remove();document.getElementById('nav').style.top='0'">×</button></div>
@@ -55,8 +75,8 @@
     <select class="language-select" id="language-select" aria-label="Language"><option value="en">English</option><option value="es">Español</option></select>
   </header>
   <main id="top">
-    <section class="hero"><div class="hero-copy"><div class="eyebrow">Bring your own event to Ralf's</div><h1>Not another <span class="accent">boring party</span></h1><div class="hero-bottom"><p class="hero-description">Games, big-screen moments, and room for your people. <strong>You bring the occasion—we'll help make it memorable.</strong></p><div class="hero-actions"><a class="cta" href="#availability" onclick="openAvailability(event)"><span class="cta-plus">+</span>Get reservation now<span class="cta-arrow">→</span></a></div></div></div><div class="service-strip" aria-label="Explore Ralf's"><a href="host.html"><span>🤝</span>Host With Us</a><a href="community.html"><span>♟️</span>Weekly Meetups</a><a href="visit.html"><span>📍</span>Opening Hours &amp; Address</a></div></section>
-    <section class="why-ralfs" id="why-ralfs"><div class="section-label">More than a room full of games.</div><h2>Why Ralf's?</h2><div style="margin:30px 0"><img src="/assets/club/hall.webp" loading="lazy" alt="The main game room with rows of orange booths and shelves of board games" style="display:block;width:100%;height:auto;aspect-ratio:2.45;object-fit:cover;object-position:50% 45%;border-radius:14px"></div><div class="value-list"><article class="value-item"><span class="value-number">01</span><div class="value-copy"><h3>Built-in energy</h3><p>Games and shared activities help everyone join in, so the host does not have to carry the whole room.</p></div></article><article class="value-item"><span class="value-number">02</span><div class="value-copy"><h3>Creative freedom</h3><p>Bring your theme, your people, and your own way of celebrating. We help make the space work around your idea.</p></div></article><article class="value-item"><span class="value-number">03</span><div class="value-copy"><h3>More than a table</h3><p>Big-screen play, board games, photos, and event support turn an ordinary gathering into a shared memory.</p></div></article></div></section>
+    <section class="hero"><div class="hero-copy"><div class="eyebrow">Bring your own event to Ralf's</div><h1>Not another <span class="accent">boring party</span></h1><div class="hero-bottom"><p class="hero-description">Games, big-screen moments, and room for your people. <strong>You bring the occasion—we'll help make it memorable.</strong></p><div class="hero-actions"><a class="cta" href="#availability" onclick="openAvailability(event)"><span class="cta-plus">+</span>Get reservation now<span class="cta-arrow">→</span></a></div></div></div><img class="hero-photo" src="/assets/club/game-night.webp" fetchpriority="high" alt="Guests playing a board game together at Ralf’s"><div class="service-strip" aria-label="Explore Ralf's"><a href="host.html"><span>🤝</span>Host With Us</a><a href="community.html"><span>♟️</span>Weekly Meetups</a><a href="visit.html"><span>📍</span>Opening Hours &amp; Address</a></div></section>
+    <section class="why-ralfs" id="why-ralfs"><div class="section-label">More than a room full of games.</div><h2>Why Ralf's?</h2><div style="margin:30px 0"><img class="club-gathering" src="/assets/club/gathering.webp" loading="lazy" alt="Guests gathering under the Ralf’s Game Club sign"></div><div class="value-list"><article class="value-item"><span class="value-number">01</span><div class="value-copy"><h3>Built-in energy</h3><p>Games and shared activities help everyone join in, so the host does not have to carry the whole room.</p></div></article><article class="value-item"><span class="value-number">02</span><div class="value-copy"><h3>Creative freedom</h3><p>Bring your theme, your people, and your own way of celebrating. We help make the space work around your idea.</p></div></article><article class="value-item"><span class="value-number">03</span><div class="value-copy"><h3>More than a table</h3><p>Big-screen play, board games, photos, and event support turn an ordinary gathering into a shared memory.</p></div></article></div></section>
     <section id="reserve-options"><div><div class="section-label">One more way to celebrate</div><h2>What if Ralf's designed and ran the whole party?</h2><p>This is a one-to-one custom event service for your group. Tell us your people, occasion, and idea—Ralf's will help design the experience, organize the space, and run the event with you.</p><a class="cta" href="custom-events.html"><span class="cta-plus">+</span>Plan my custom event<span class="cta-arrow">→</span></a></div><div class="reserve-panel" id="spaces"><div class="reserve-option">One-to-one planning <span>Your idea →</span></div><div class="reserve-option">Custom space &amp; activities <span>Designed for you →</span></div><div class="reserve-option">Hosted by Ralf's <span>We run the party →</span></div></div></section>
   </main>
   <dialog class="availability-dialog" id="availability-dialog">
